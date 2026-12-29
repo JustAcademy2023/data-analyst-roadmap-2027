@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Analyst Roadmap 2027: A Step-by-Step Guide to Becoming a Data Analyst</title>
+<meta name="description" content="Follow the Data Analyst Roadmap 2027 as an interactive metro map covering Excel, statistics, SQL, Power BI, Python and portfolio projects.">
+<meta property="og:title" content="Data Analyst Roadmap 2027">
+<meta property="og:description" content="Seven stops from your first question to your first portfolio.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='16' width='7' height='13' fill='%23FF5D5D'/><rect x='13' y='9' width='7' height='20' fill='%23FFC53D'/><rect x='23' y='3' width='7' height='26' fill='%230FB5A2'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1F4B;--paper:#F3F6FF;--card:#fff;--blue:#2F5BFF;--coral:#FF5D5D;--sun:#FFC53D;--teal:#0FB5A2;--soft:#D5DCF5}
+@media (prefers-color-scheme:dark){:root{--ink:#EEF1FF;--paper:#11142F;--card:#1C2048;--soft:#353B73;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08}
+h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:.5rem}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:4px solid var(--ink)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;gap:10px;align-items:center;font:800 1.15rem 'Bricolage Grotesque',sans-serif;text-decoration:none}
+.bars{display:flex;gap:3px;align-items:flex-end;height:26px}
+.bars i{width:7px;background:var(--coral);height:45%}
+.bars i+i{background:var(--sun);height:70%}
+.bars i+i+i{background:var(--teal);height:100%}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--blue)}
+#menu{display:none}
+.btn{display:inline-block;padding:13px 24px;border:3px solid var(--ink);border-radius:99px;font-weight:600;text-decoration:none;background:var(--card);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.btn.go{background:var(--sun);color:#1B1F4B}
+.hero{background:var(--blue);color:#fff;padding:70px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(2.5rem,7.5vw,5.6rem);max-width:13ch}
+.hero p{max-width:52ch;font-size:1.15rem;margin:20px 0 30px}
+.hero .btns{display:flex;gap:16px;flex-wrap:wrap;color:var(--ink)}
+.track{height:70px;margin-top:50px;position:relative;background:linear-gradient(var(--coral),var(--coral)) 0 30px/100% 12px no-repeat}
+.train{position:absolute;top:16px;width:130px;height:40px;border-radius:12px 24px 12px 12px;background:repeating-linear-gradient(90deg,transparent 0 12px,#1B1F4B 12px 30px,transparent 30px 38px) 6px 8px/100% 14px no-repeat,var(--sun);animation:ride 9s linear infinite}
+@keyframes ride{from{left:-140px}to{left:100%}}
+section{padding:70px 0}
+.meter{height:14px;background:var(--soft);border-radius:9px;margin:22px 0 6px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--teal);transition:width .4s}
+.line{display:flex;justify-content:space-between;position:relative;margin:30px 0}
+.line:before{content:"";position:absolute;left:5%;right:5%;top:20px;height:10px;background:var(--coral)}
+.stop{position:relative;flex:1;background:none;border:0;color:inherit;font:600 .95rem Figtree,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px}
+.stop b{width:50px;height:50px;border-radius:50%;background:var(--card);border:6px solid var(--ink);transition:transform .2s}
+.stop:hover b{transform:scale(1.15)}
+.stop[aria-pressed=true] b{background:var(--sun);transform:scale(1.2)}
+.stop.done b{background:var(--teal)}
+.panel{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:28px;box-shadow:8px 8px 0 var(--blue)}
+.panel h3{font-size:1.7rem;margin-bottom:10px}
+.panel p{margin-bottom:14px;max-width:65ch}
+.panel button{cursor:pointer;color:inherit;font:600 1rem Figtree,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;margin-top:30px}
+.ticket{display:flex;flex-direction:column;background:var(--card);border-radius:20px;overflow:hidden;text-decoration:none;border:3px solid var(--ink);transition:transform .2s}
+.ticket:hover{transform:translateY(-6px) rotate(-1deg)}
+.ticket h3{padding:26px 22px;font-size:1.45rem;color:#1B1F4B;background:var(--c,var(--sun));min-height:130px}
+.ticket p{padding:18px 22px;flex:1}
+.ticket span{padding:14px 22px;border-top:3px dashed var(--ink);font-weight:600}
+.services{background:var(--teal);color:#08211E}
+.services .btns{display:flex;flex-wrap:wrap;gap:18px;margin-top:26px}
+.services .btn{background:#fff;color:#1B1F4B;border-color:#1B1F4B;box-shadow:4px 4px 0 #1B1F4B}
+.board{background:#1B1F4B;color:#fff;border-radius:22px;padding:10px 24px;margin-top:26px}
+.board a{display:flex;justify-content:space-between;gap:20px;padding:22px 0;text-decoration:none;font-size:1.15rem;border-bottom:1px solid #ffffff30}
+.board a:last-child{border:0}
+.board a:hover{color:var(--sun)}
+.board em{font-style:normal;color:var(--sun);white-space:nowrap;font-weight:600}
+footer{background:#0F1233;color:#fff;padding:50px 0 30px;border-top:12px solid var(--coral)}
+footer .grid{margin:0 0 30px}
+footer a{display:block;text-decoration:none;padding:4px 0}
+footer a:hover{color:var(--sun)}
+@media (max-width:720px){
+#menu{display:block;background:none;border:2px solid var(--ink);border-radius:10px;padding:6px 14px;color:inherit;font:600 1rem Figtree,sans-serif}
+nav{display:none;width:100%;flex-direction:column;gap:12px;padding:0 0 18px}
+nav.open{display:flex}
+.line{flex-direction:column;gap:18px}
+.line:before{left:20px;right:auto;top:20px;bottom:20px;width:10px;height:auto}
+.stop{flex-direction:row;padding:0;font-size:1.05rem}
+.board a{flex-direction:column;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.train{left:60%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>Analyst Line 2027</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#map">Roadmap</a><a href="#courses">Courses</a><a href="#start">Demo and app</a><a href="#guides">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>Data Analyst Roadmap 2027</h1>
+    <p>A step-by-step guide to becoming a data analyst. Seven stops, one clear line, and you decide the pace.</p>
+    <div class="btns">
+      <a class="btn go" href="#map">Ride the roadmap</a>
+      <a class="btn" href="https://www.justacademy.co/register-for-course-demo" target="_blank" rel="noopener">Register for a demo</a>
+    </div>
+  </div>
+  <div class="track" aria-hidden="true"><div class="train"></div></div>
+</div>
+
+<section id="map" class="wrap">
+  <h2>Tap a station</h2>
+  <p>See what to learn there and how to know you are ready to move on.</p>
+  <div class="meter"><i id="fill"></i></div>
+  <p id="count" aria-live="polite"></p>
+  <div class="line" id="line"></div>
+  <div class="panel">
+    <h3 id="title"></h3>
+    <p id="learn"></p>
+    <p><strong>Move on when</strong> <span id="ready"></span></p>
+    <button class="btn" id="done"></button>
+  </div>
+</section>
+
+<section id="courses" class="wrap">
+  <h2>Pick your ticket</h2>
+  <p>Four learning routes. Open any one to read its full details.</p>
+  <div class="grid">
+    <a class="ticket" href="https://www.justacademy.co/course-detail/data-analyst-foundation-advanced-excel-sql-power-bi" target="_blank" rel="noopener"><h3>Data Analyst Foundation</h3><p>Advanced Excel, SQL and Power BI together.</p><span>View this course</span></a>
+    <a class="ticket" style="--c:var(--coral)" href="https://www.justacademy.co/job-bootcamp-detail/data-analytics-bootcamp-online-live-training-with-real-world-projects" target="_blank" rel="noopener"><h3>Data Analytics Bootcamp</h3><p>Online live training with real world projects.</p><span>View the bootcamp</span></a>
+    <a class="ticket" style="--c:var(--teal)" href="https://www.justacademy.co/course-detail/business-analyst-course" target="_blank" rel="noopener"><h3>Business Analyst Course</h3><p>For those drawn to business needs and decisions.</p><span>View this course</span></a>
+    <a class="ticket" style="--c:#9DB4FF" href="https://www.justacademy.co/course-detail/power-bi-and-sql" target="_blank" rel="noopener"><h3>Power BI and SQL</h3><p>Query your data, then turn it into dashboards.</p><span>View this course</span></a>
+  </div>
+</section>
+
+<section id="start" class="services">
+  <div class="wrap">
+    <h2>Before you board</h2>
+    <p>Try a demo, read the brochure or take learning with you on your phone.</p>
+    <div class="btns">
+      <a class="btn" href="https://www.justacademy.co/register-for-course-demo" target="_blank" rel="noopener">Register for a demo</a>
+      <a class="btn" href="https://www.justacademy.co/download-general-brochure" target="_blank" rel="noopener">Download the brochure</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.pc.justacademy&amp;hl=en_IN" target="_blank" rel="noopener">Get the Android app</a>
+    </div>
+  </div>
+</section>
+
+<section id="guides" class="wrap">
+  <h2>Departures: further reading</h2>
+  <div class="board">
+    <a href="https://www.justacademy.co/blog-detail/power-bi-and-sql-roadmap-2027-beginner-to-advanced-skills-dax-power-query-and-dashboard-projects" target="_blank" rel="noopener"><span>Power BI and SQL Roadmap 2027: DAX, Power Query and dashboard projects</span><em>Read guide</em></a>
+    <a href="https://www.justacademy.co/blog-detail/data-analytics-vs-business-analytics-in-2027-skills-tools-job-roles-and-salary-comparison-in-india" target="_blank" rel="noopener"><span>Data Analytics vs Business Analytics in 2027: skills, roles and salaries in India</span><em>Read guide</em></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><h3>Analyst Line 2027</h3><p>Stay curious, check your numbers and keep moving one stop at a time.</p></div>
+      <div><h3>Explore</h3><a href="#map">Roadmap</a><a href="#courses">Courses</a><a href="#guides">Guides</a></div>
+      <div><h3>Start</h3>
+        <a href="https://www.justacademy.co/register-for-course-demo" target="_blank" rel="noopener">Demo registration</a>
+        <a href="https://www.justacademy.co/download-general-brochure" target="_blank" rel="noopener">Brochure</a>
+        <a href="https://play.google.com/store/apps/details?id=com.pc.justacademy&amp;hl=en_IN" target="_blank" rel="noopener">Android app</a></div>
+    </div>
+    <p>Course, demo, brochure and guide links open on justacademy.co. The app link opens Google Play.</p>
+  </div>
+</footer>
+
+<script>
+const stops=[
+["Questions","Turn a vague worry into a question with a measure, a time period and a comparison.","you can say what decision your answer will change."],
+["Excel","Formulas, lookups, PivotTables and data cleaning with Power Query.","you can clean and summarise an unfamiliar file on your own."],
+["Statistics","Averages, spread, sampling, outliers and the limits of correlation.","you can explain what else might cause a pattern."],
+["SQL","Filtering, grouping, joins, CTEs and window functions.","you can join tables and check that the totals still make sense."],
+["Power BI","Data modelling, DAX measures and clear dashboard design.","someone understands your main chart in ten seconds."],
+["Python","Core basics, pandas for tables and simple charts.","a short script handles a task you used to repeat by hand."],
+["Portfolio","Projects that show your question, method, findings and recommendation.","you can talk through one project from start to finish."]];
+const $=id=>document.getElementById(id),done=new Set();let now=0;
+const btns=stops.map((s,i)=>{const b=document.createElement("button");b.className="stop";b.innerHTML="<b></b>"+s[0];b.onclick=()=>{now=i;draw()};$("line").append(b);return b});
+function draw(){
+  btns.forEach((b,i)=>{b.setAttribute("aria-pressed",i===now);b.classList.toggle("done",done.has(i))});
+  $("title").textContent="Stop "+(now+1)+": "+stops[now][0];
+  $("learn").textContent=stops[now][1];
+  $("ready").textContent=stops[now][2];
+  $("done").textContent=done.has(now)?"Undo this stop":"I have done this stop";
+  $("fill").style.width=done.size/stops.length*100+"%";
+  $("count").textContent=done.size===stops.length?"All seven stops complete. Time to apply!":done.size+" of "+stops.length+" stops complete";
+}
+$("done").onclick=()=>{if(done.has(now))done.delete(now);else{done.add(now);if(now<stops.length-1)now++}draw()};
+$("menu").onclick=()=>$("menu").setAttribute("aria-expanded",$("nav").classList.toggle("open"));
+$("nav").onclick=()=>{$("nav").classList.remove("open");$("menu").setAttribute("aria-expanded",false)};
+draw();
+</script>
+</body>
+</html>
